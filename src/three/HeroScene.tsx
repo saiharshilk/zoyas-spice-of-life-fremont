@@ -42,7 +42,16 @@ function Rig({ plan, progress, pointer }: { plan: Plan; progress: RefObject<numb
     cam.position.y -= c.y * 0.25;
     look.lerpVectors(a[1], a[3], e);
     cam.lookAt(look);
-    const fov = coverFov(plan.fov, plan.aspect, size.width / size.height);
+    const aspect = size.width / size.height;
+    if (plan === TALL && aspect > plan.aspect) {
+      // Tablets: crop from the top, like the poster's object-position, so the palaw stays in view.
+      const full = size.width / plan.aspect;
+      cam.fov = plan.fov;
+      cam.setViewOffset(size.width, full, 0, (full - size.height) * (1 - e / 2), size.width, size.height);
+      return;
+    }
+    if (cam.view) cam.clearViewOffset();
+    const fov = coverFov(plan.fov, plan.aspect, aspect);
     if (Math.abs(cam.fov - fov) > 0.001) {
       cam.fov = fov;
       cam.updateProjectionMatrix();

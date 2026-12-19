@@ -108,6 +108,7 @@
   @media (max-width: 39.999rem) { .hero-copy { padding-block-start: 5.25rem; } }
   .hero-title { font-family: var(--font-display); font-weight: 600; font-size: var(--text-hero); line-height: 0.95; letter-spacing: -0.02em; color: var(--saffron-cream); text-wrap: balance; }
   .hero-poster, .hero-poster picture { position: absolute; inset: 0; }
+  @media (max-aspect-ratio: 9/10) { .hero-cloth, .hero-dishes { object-position: 50% 100%; } }
   .hero-layer { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
   /* Cards */

@@ -8,7 +8,19 @@ A one-page website for a halal restaurant at 3988 Washington Blvd, Fremont, CA 9
 > **Concept site.** It is not yet affiliated with or approved by the restaurant. Until the owner
 > approves it, the footer says so and search engines are told not to index it.
 
-<!-- scores -->
+## Lighthouse scores
+
+Measured on the live address on 19 December 2026 with Lighthouse 13.9.1.
+
+| | Performance | Accessibility | Best practices | SEO |
+|---|---|---|---|---|
+| Mobile | 100 | 100 | 100 | 66 (see below) |
+| Desktop | 99 | 100 | 100 | 66 (see below) |
+
+- SEO is 66 only because of the `noindex` tag that stays until the owner approves the site. The same
+  build without that tag scores 100.
+- On phones the live 3D loads at the first touch or scroll, so the mobile score measures the page with
+  its still images, not the running 3D scenes.
 
 ## Run it
 
