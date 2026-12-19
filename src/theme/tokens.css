@@ -1,0 +1,42 @@
+/* THE DASTARKHAN: design tokens */
+:root {
+  /* Colour */
+  --saffron-cream: #fbf4e6;
+  --night-indigo: #17213a;
+  --copper: #b8683a;
+  --brass: #c9a050;
+  --pomegranate: #a3182f;
+  --kilim-madder: #c0392b;
+  --lapis: #26508f;
+  --cardamom: #7a9a5a;
+  --saffron: #f2a21a;
+
+  /* Derived, tuned for WCAG AA */
+  --cream-deep: #f3e7cf;
+  --indigo-deep: #0f172b;
+  --indigo-raised: #202c4a;
+  --copper-deep: #8f4a24;
+  --copper-light: #e2a67c;
+  --ink-soft: #46506a;
+  --cream-soft: #d9d3c6;
+
+  /* Type */
+  --font-display: 'Playfair Display', 'Playfair Fallback', Georgia, serif;
+  --font-body: 'Vazirmatn', 'Vazirmatn Fallback', system-ui, sans-serif;
+  --font-caps: 'Cinzel Decorative', Georgia, serif;
+  --font-hand: 'Caveat', 'Segoe Print', cursive;
+  --text-hero: clamp(3rem, 8.6vw, 8.25rem);
+  --text-section: clamp(2.25rem, 5vw, 4.25rem);
+  --text-dish: clamp(1.75rem, 3vw, 2.75rem);
+
+  /* Space and shape */
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --section: clamp(4.5rem, 10vw, 9rem);
+  --wrap: 84rem;
+  --radius-card: 1.25rem;
+  --radius-button: 0.75rem;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 480ms;
+}
